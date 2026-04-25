@@ -15,7 +15,7 @@ public final class Tape {
      * @param input input symbols as digits, or an empty string for all blanks
      */
     public Tape(String input) {
-        int initialLength = Math.max(16, input.length() + 8);
+        int initialLength = Math.max(16, input.length() * 2 + 16);
         cells = new int[initialLength];
         offset = initialLength / 2;
         minVisited = 0;
